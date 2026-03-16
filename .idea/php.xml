@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="LaravelPint">
+    <laravel_pint_settings>
+      <LaravelPintConfiguration tool_path="$PROJECT_DIR$/aibot/vendor/bin/pint" />
+    </laravel_pint_settings>
+  </component>
+  <component name="MessDetectorOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PHPCSFixerOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PHPCodeSnifferOptionsConfiguration">
+    <option name="highlightLevel" value="WARNING" />
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PhpIncludePathManager">
+    <include_path>
+      <path value="$PROJECT_DIR$/aibot/vendor/composer" />
+      <path value="$PROJECT_DIR$/aibot/vendor/psr/container" />
+      <path value="$PROJECT_DIR$/aibot/vendor/psr/clock" />
+      <path value="$PROJECT_DIR$/aibot/vendor/psr/http-client" />
+      <path value="$PROJECT_DIR$/aibot/vendor/psr/event-dispatcher" />
+      <path value="$PROJECT_DIR$/aibot/vendor/psr/http-message" />
+      <path value="$PROJECT_DIR$/aibot/vendor/psr/http-factory" />
+      <path value="$PROJECT_DIR$/aibot/vendor/psr/simple-cache" />
+      <path value="$PROJECT_DIR$/aibot/vendor/psr/log" />
+      <path value="$PROJECT_DIR$/aibot/vendor/filp/whoops" />
+      <path value="$PROJECT_DIR$/aibot/vendor/psy/psysh" />
+      <path value="$PROJECT_DIR$/aibot/vendor/brick/math" />
+      <path value="$PROJECT_DIR$/aibot/vendor/voku/portable-ascii" />
+      <path value="$PROJECT_DIR$/aibot/vendor/nette/utils" />
+      <path value="$PROJECT_DIR$/aibot/vendor/nette/schema" />
+      <path value="$PROJECT_DIR$/aibot/vendor/league/commonmark" />
+      <path value="$PROJECT_DIR$/aibot/vendor/nikic/php-parser" />
+      <path value="$PROJECT_DIR$/aibot/vendor/league/event" />
+      <path value="$PROJECT_DIR$/aibot/vendor/league/config" />
+      <path value="$PROJECT_DIR$/aibot/vendor/league/flysystem-local" />
+      <path value="$PROJECT_DIR$/aibot/vendor/league/flysystem" />
+      <path value="$PROJECT_DIR$/aibot/vendor/league/uri" />
+      <path value="$PROJECT_DIR$/aibot/vendor/league/mime-type-detection" />
+      <path value="$PROJECT_DIR$/aibot/vendor/nesbot/carbon" />
+      <path value="$PROJECT_DIR$/aibot/vendor/league/uri-interfaces" />
+      <path value="$PROJECT_DIR$/aibot/vendor/ramsey/uuid" />
+      <path value="$PROJECT_DIR$/aibot/vendor/ramsey/collection" />
+      <path value="$PROJECT_DIR$/aibot/vendor/vlucas/phpdotenv" />
+      <path value="$PROJECT_DIR$/aibot/vendor/staabm/side-effects-detector" />
+      <path value="$PROJECT_DIR$/aibot/vendor/egulias/email-validator" />
+      <path value="$PROJECT_DIR$/aibot/vendor/dflydev/dot-access-data" />
+      <path value="$PROJECT_DIR$/aibot/vendor/laravel/pail" />
+      <path value="$PROJECT_DIR$/aibot/vendor/laravel/framework" />
+      <path value="$PROJECT_DIR$/aibot/vendor/laravel/prompts" />
+      <path value="$PROJECT_DIR$/aibot/vendor/laravel/pint" />
+      <path value="$PROJECT_DIR$/aibot/vendor/laravel/serializable-closure" />
+      <path value="$PROJECT_DIR$/aibot/vendor/laravel/sail" />
+      <path value="$PROJECT_DIR$/aibot/vendor/mockery/mockery" />
+      <path value="$PROJECT_DIR$/aibot/vendor/laravel/tinker" />
+      <path value="$PROJECT_DIR$/aibot/vendor/myclabs/deep-copy" />
+      <path value="$PROJECT_DIR$/aibot/vendor/monolog/monolog" />
+      <path value="$PROJECT_DIR$/aibot/vendor/phar-io/version" />
+      <path value="$PROJECT_DIR$/aibot/vendor/phar-io/manifest" />
+      <path value="$PROJECT_DIR$/aibot/vendor/phpunit/php-file-iterator" />
+      <path value="$PROJECT_DIR$/aibot/vendor/phpunit/php-code-coverage" />
+      <path value="$PROJECT_DIR$/aibot/vendor/phpunit/php-text-template" />
+      <path value="$PROJECT_DIR$/aibot/vendor/phpunit/php-invoker" />
+      <path value="$PROJECT_DIR$/aibot/vendor/phpunit/phpunit" />
+      <path value="$PROJECT_DIR$/aibot/vendor/phpunit/php-timer" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/console" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/clock" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/deprecation-contracts" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/css-selector" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/event-dispatcher" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/error-handler" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/finder" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/event-dispatcher-contracts" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/http-kernel" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/http-foundation" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/mime" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/mailer" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/polyfill-intl-grapheme" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/polyfill-ctype" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/polyfill-intl-normalizer" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/polyfill-intl-idn" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/polyfill-php80" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/polyfill-mbstring" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/polyfill-php84" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/polyfill-php83" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/polyfill-uuid" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/polyfill-php85" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/routing" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/process" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/string" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/service-contracts" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/translation-contracts" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/translation" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/var-dumper" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/uid" />
+      <path value="$PROJECT_DIR$/aibot/vendor/theseer/tokenizer" />
+      <path value="$PROJECT_DIR$/aibot/vendor/symfony/yaml" />
+      <path value="$PROJECT_DIR$/aibot/vendor/doctrine/lexer" />
+      <path value="$PROJECT_DIR$/aibot/vendor/doctrine/inflector" />
+      <path value="$PROJECT_DIR$/aibot/vendor/hamcrest/hamcrest-php" />
+      <path value="$PROJECT_DIR$/aibot/vendor/fakerphp/faker" />
+      <path value="$PROJECT_DIR$/aibot/vendor/carbonphp/carbon-doctrine-types" />
+      <path value="$PROJECT_DIR$/aibot/vendor/irazasyed/telegram-bot-sdk" />
+      <path value="$PROJECT_DIR$/aibot/vendor/fruitcake/php-cors" />
+      <path value="$PROJECT_DIR$/aibot/vendor/ralouphie/getallheaders" />
+      <path value="$PROJECT_DIR$/aibot/vendor/phpoption/phpoption" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/code-unit" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/cli-parser" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/comparator" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/code-unit-reverse-lookup" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/diff" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/complexity" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/exporter" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/environment" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/lines-of-code" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/global-state" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/object-reflector" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/object-enumerator" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/type" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/recursion-context" />
+      <path value="$PROJECT_DIR$/aibot/vendor/guzzlehttp/guzzle" />
+      <path value="$PROJECT_DIR$/aibot/vendor/sebastian/version" />
+      <path value="$PROJECT_DIR$/aibot/vendor/guzzlehttp/psr7" />
+      <path value="$PROJECT_DIR$/aibot/vendor/guzzlehttp/promises" />
+      <path value="$PROJECT_DIR$/aibot/vendor/nunomaduro/collision" />
+      <path value="$PROJECT_DIR$/aibot/vendor/guzzlehttp/uri-template" />
+      <path value="$PROJECT_DIR$/aibot/vendor/nunomaduro/termwind" />
+      <path value="$PROJECT_DIR$/aibot/vendor/dragonmantank/cron-expression" />
+      <path value="$PROJECT_DIR$/aibot/vendor/tijsverkoyen/css-to-inline-styles" />
+      <path value="$PROJECT_DIR$/aibot/vendor/graham-campbell/result-type" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/guzzlehttp/psr7" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/guzzlehttp/uri-template" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/nunomaduro/collision" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/nunomaduro/termwind" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/tijsverkoyen/css-to-inline-styles" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/dragonmantank/cron-expression" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/graham-campbell/result-type" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/composer" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/psr/clock" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/psr/container" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/psr/event-dispatcher" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/psr/http-client" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/psr/http-factory" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/psr/http-message" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/psr/log" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/psr/simple-cache" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/psy/psysh" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/filp/whoops" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/voku/portable-ascii" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/brick/math" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/nette/schema" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/nette/utils" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/nikic/php-parser" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/league/commonmark" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/league/config" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/league/flysystem" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/league/flysystem-local" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/league/mime-type-detection" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/league/uri" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/league/uri-interfaces" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/nesbot/carbon" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/ramsey/collection" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/ramsey/uuid" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/staabm/side-effects-detector" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/vlucas/phpdotenv" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/dflydev/dot-access-data" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/egulias/email-validator" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/laravel/framework" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/laravel/pail" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/laravel/pint" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/laravel/prompts" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/laravel/sail" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/laravel/serializable-closure" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/laravel/tinker" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/mockery/mockery" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/monolog/monolog" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/myclabs/deep-copy" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/phar-io/manifest" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/phar-io/version" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/phpunit/php-code-coverage" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/phpunit/php-file-iterator" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/phpunit/php-invoker" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/phpunit/php-text-template" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/phpunit/php-timer" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/phpunit/phpunit" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/clock" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/console" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/css-selector" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/deprecation-contracts" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/error-handler" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/event-dispatcher" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/event-dispatcher-contracts" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/finder" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/http-foundation" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/http-kernel" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/mailer" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/mime" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/polyfill-ctype" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/polyfill-intl-grapheme" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/polyfill-intl-idn" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/polyfill-intl-normalizer" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/polyfill-mbstring" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/polyfill-php80" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/polyfill-php83" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/polyfill-php84" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/polyfill-php85" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/polyfill-uuid" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/process" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/routing" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/service-contracts" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/string" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/translation" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/translation-contracts" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/uid" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/var-dumper" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/symfony/yaml" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/theseer/tokenizer" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/doctrine/inflector" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/doctrine/lexer" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/fakerphp/faker" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/hamcrest/hamcrest-php" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/carbonphp/carbon-doctrine-types" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/fruitcake/php-cors" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/phpoption/phpoption" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/ralouphie/getallheaders" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/cli-parser" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/code-unit" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/code-unit-reverse-lookup" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/comparator" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/complexity" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/diff" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/environment" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/exporter" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/global-state" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/lines-of-code" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/object-enumerator" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/object-reflector" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/recursion-context" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/type" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/sebastian/version" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/guzzlehttp/guzzle" />
+      <path value="$PROJECT_DIR$/To-Do/vendor/guzzlehttp/promises" />
+    </include_path>
+  </component>
+  <component name="PhpProjectSharedConfiguration" php_language_level="8.2" />
+  <component name="PhpStanOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PhpUnit">
+    <phpunit_settings>
+      <PhpUnitSettings configuration_file_path="$PROJECT_DIR$/aibot/phpunit.xml" custom_loader_path="$PROJECT_DIR$/aibot/vendor/autoload.php" use_configuration_file="true" />
+      <PhpUnitSettings configuration_file_path="$PROJECT_DIR$/To-Do/phpunit.xml" custom_loader_path="$PROJECT_DIR$/To-Do/vendor/autoload.php" use_configuration_file="true" />
+    </phpunit_settings>
+  </component>
+  <component name="PsalmOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+</project>
